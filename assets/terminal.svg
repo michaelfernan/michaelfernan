@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="350" viewBox="0 0 820 350" role="img" aria-label="Terminal animado com apresentação de Michael Fernandes">
+<defs>
+<linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0f2027"/><stop offset=".6" stop-color="#161b22"/><stop offset="1" stop-color="#0d1117"/></linearGradient>
+<linearGradient id="b" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#28910F"/><stop offset="1" stop-color="#203a43"/></linearGradient>
+<clipPath id="c0"><rect x="58" y="62" height="24" width="0"><animate attributeName="width" from="0" to="68" begin="0.60s" dur="0.50s" fill="freeze"/></rect></clipPath><clipPath id="c1"><rect x="58" y="112" height="24" width="0"><animate attributeName="width" from="0" to="135" begin="1.90s" dur="0.58s" fill="freeze"/></rect></clipPath><clipPath id="c2"><rect x="58" y="162" height="24" width="0"><animate attributeName="width" from="0" to="413" begin="3.29s" dur="1.89s" fill="freeze"/></rect></clipPath><clipPath id="c3"><rect x="58" y="212" height="24" width="0"><animate attributeName="width" from="0" to="87" begin="5.97s" dur="0.50s" fill="freeze"/></rect></clipPath><clipPath id="c4"><rect x="58" y="262" height="24" width="0"><animate attributeName="width" from="0" to="144" begin="7.27s" dur="0.63s" fill="freeze"/></rect></clipPath>
+</defs>
+<rect x="1" y="1" width="818" height="348" rx="14" fill="url(#g)" stroke="url(#b)" stroke-width="2"/>
+<rect x="1" y="1" width="818" height="38" rx="14" fill="#161b22"/><rect x="1" y="26" width="818" height="13" fill="#161b22"/>
+<circle cx="26" cy="20" r="6.5" fill="#ff5f56"/><circle cx="48" cy="20" r="6.5" fill="#ffbd2e"/><circle cx="70" cy="20" r="6.5" fill="#27c93f"/>
+<text x="410.0" y="25" text-anchor="middle" fill="#8b949e" font-family="'Fira Code','JetBrains Mono',Consolas,'Courier New',monospace" font-size="13">michael@dev: ~/apresentacao</text>
+<g font-family="'Fira Code','JetBrains Mono',Consolas,'Courier New',monospace" font-size="16">
+<text x="32" y="78" fill="#28910F" opacity="0">❯<set attributeName="opacity" to="1" begin="0.30s" fill="freeze"/></text>
+<text x="58" y="78" fill="#e6edf3" clip-path="url(#c0)">whoami</text>
+<text x="58" y="102" fill="#e6edf3" opacity="0">michael — desenvolvedor full stack · 100% remoto<animate attributeName="opacity" from="0" to="1" begin="1.35s" dur="0.35s" fill="freeze"/></text>
+<text x="32" y="128" fill="#28910F" opacity="0">❯<set attributeName="opacity" to="1" begin="1.60s" fill="freeze"/></text>
+<text x="58" y="128" fill="#e6edf3" clip-path="url(#c1)">cat stack.txt</text>
+<text x="58" y="152" fill="#7ee787" opacity="0">TypeScript · Next.js · Angular · NestJS · PostgreSQL · Redis<animate attributeName="opacity" from="0" to="1" begin="2.74s" dur="0.35s" fill="freeze"/></text>
+<text x="32" y="178" fill="#28910F" opacity="0">❯<set attributeName="opacity" to="1" begin="2.99s" fill="freeze"/></text>
+<text x="58" y="178" fill="#e6edf3" clip-path="url(#c2)">git log --oneline --author=michael | wc -l</text>
+<text x="58" y="202" fill="#e6edf3" opacity="0">1700+  commits em produção (ERP + SaaS + service desk)<animate attributeName="opacity" from="0" to="1" begin="5.42s" dur="0.35s" fill="freeze"/></text>
+<text x="32" y="228" fill="#28910F" opacity="0">❯<set attributeName="opacity" to="1" begin="5.67s" fill="freeze"/></text>
+<text x="58" y="228" fill="#e6edf3" clip-path="url(#c3)">npm test</text>
+<text x="58" y="252" fill="#7ee787" opacity="0">✓ 89 arquivos de teste · Vitest + Playwright<animate attributeName="opacity" from="0" to="1" begin="6.72s" dur="0.35s" fill="freeze"/></text>
+<text x="32" y="278" fill="#28910F" opacity="0">❯<set attributeName="opacity" to="1" begin="6.97s" fill="freeze"/></text>
+<text x="58" y="278" fill="#e6edf3" clip-path="url(#c4)">open portfolio</text>
+<text x="58" y="302" fill="#58a6ff" opacity="0">→ michaelfernandes.vercel.app<animate attributeName="opacity" from="0" to="1" begin="8.15s" dur="0.35s" fill="freeze"/></text>
+<text x="32" y="328" fill="#28910F" opacity="0">❯<set attributeName="opacity" to="1" begin="8.71s" fill="freeze"/></text>
+<rect x="58" y="312" width="10" height="20" fill="#28910F" opacity="0"><set attributeName="opacity" to="1" begin="8.71s" fill="freeze"/><animate attributeName="fill-opacity" values="1;0;1" dur="1s" begin="8.71s" repeatCount="indefinite"/></rect>
+</g>
+</svg>

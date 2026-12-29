@@ -1,99 +1,175 @@
-<div align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=28&pause=1000&color=28910F&background=FF1FFD00&width=435&lines=Hello!+Welcome+!!;I'm+Michael+Fernandes;Full+Stack+Developer;Java+%7C+Node.js+%7C+React+%7C+Angular;Clean+Code+%26+DevOps+Enthusiast" alt="Typing SVG" />
-  </a>
-</div>
-
-<div align="justify">
-<h1>💫 Sobre mim</h1>
-
-<img src="https://github.com/michaelfernan/michaelfernan/assets/111091339/099f1502-7121-4c9b-bf8a-dc69a29cdc74" width="250px" align="right" alt="Desenho de Michael" style="border-radius: 100px;">
-
-Olá! Sou **Michael Fernandes**, um **Desenvolvedor Full Stack** apaixonado por transformar problemas complexos em soluções escaláveis.
-
-Com um background analítico em **Ciências Biológicas** e cursando **Engenharia de Software**, combino método científico com boas práticas de desenvolvimento. Tenho experiência prática (Freelance e Projetos Reais) construindo arquiteturas robustas utilizando **Java (Spring Boot)** e **Node.js (NestJS)**, além de interfaces modernas com **React**, **Next.js** e **Angular**.
-
-Minha stack vai além do código: tenho vivência com **AWS**, **Docker**, **CI/CD** e integração de microsserviços.
-
-🎯 **Atualmente:** Foco em arquitetura de software, Cloud Computing e Clean Architecture.
-💼 **Objetivo:** Disponível para atuar em projetos desafiadores como **Full Stack, Back-End ou Front-End**, trazendo versatilidade e compromisso com a entrega.
-
-</div>
-
----
-
-### 🛠️ Tech Stack & Ferramentas
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:28910F&height=200&section=header&text=Michael%20Fernandes&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Desenvolvedor%20Full%20Stack&descAlignY=58&descSize=20&animation=twinkling" width="100%" alt="Michael Fernandes" />
 
 <div align="center">
 
-**Linguagens**
-<br>
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=java&logoColor=white)
-![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
-![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=c-sharp&logoColor=white)
-![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white)
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=28910F&center=true&vCenter=true&width=640&lines=TypeScript+%7C+Next.js+%7C+Angular+%7C+NestJS;Node.js+%7C+PostgreSQL+%7C+MongoDB+%7C+Redis;SaaS+multi-tenant%2C+ERP+e+integra%C3%A7%C3%B5es+fiscais;Dispon%C3%ADvel+para+vagas+100%25+remotas" alt="Typing SVG" />
+</a>
 
-**Front-End**
-<br>
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
-![NextJS](https://img.shields.io/badge/next.js-black?style=for-the-badge&logo=next.js&logoColor=white)
-![Angular](https://img.shields.io/badge/angular-%23DD0031.svg?style=for-the-badge&logo=angular&logoColor=white)
-![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white)
+<p><i>"Eu transformo regra de negócio complicada em software simples de usar, seguro e testado."</i></p>
 
-**Back-End**
-<br>
-![Spring](https://img.shields.io/badge/spring-%236DB33F.svg?style=for-the-badge&logo=spring&logoColor=white)
-![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
-![NestJS](https://img.shields.io/badge/nestjs-%23E0234E.svg?style=for-the-badge&logo=nestjs&logoColor=white)
-![GraphQL](https://img.shields.io/badge/-GraphQL-E10098?style=for-the-badge&logo=graphql&logoColor=white)
-
-**Infra, Dados & DevOps**
-<br>
-![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white)
-![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/postgresql-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white)
-
-</div>
-
----
-
-### 📊 GitHub Stats
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=michaelfernan&theme=vue-dark&hide_border=false&include_all_commits=true&count_private=true" alt="GitHub Stats" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=michaelfernan&theme=vue-dark&hide_border=false" alt="GitHub Streak" />
-  <br>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=michaelfernan&theme=vue-dark&hide_border=false&layout=compact" alt="Top Languages" />
-</div>
-
----
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/michaelfernan/michaelfernan/output/github-contribution-grid-snake.svg" alt="Snake animation" />
-</p>
-
----
-
-### 🏆 GitHub Trophies
-
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=michaelfernan&theme=radical&no-frame=false&no-bg=true&margin-w=4" alt="Trophies" />
-</div>
-
----
-
-### 📧 Vamos conversar?
-
-<div align="center">
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/fernandes-michael)
+[![Portfólio](https://img.shields.io/badge/Portf%C3%B3lio-28910F?style=for-the-badge&logo=googlechrome&logoColor=white)](https://michaelfernandes.vercel.app)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/fernandes-michael)
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:michaelfernandees@gmail.com)
 [![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/5524981411077)
 
+<br/>
+
+<a href="https://michaelfernandes.vercel.app"><img src="./assets/terminal.svg" width="88%" alt="Terminal animado: whoami, stack, commits, testes e portfólio" /></a>
+
 </div>
 
 ---
 
-<p align="center">Proudly created with GPRM (<a href="https://gprm.itsvg.in">gprm.itsvg.in</a>)</p>
+## 💫 Sobre mim
+
+<img src="https://github.com/michaelfernan/michaelfernan/assets/111091339/099f1502-7121-4c9b-bf8a-dc69a29cdc74" width="210px" align="right" alt="Desenho de Michael" />
+
+Olá! Sou **Michael Fernandes**, **Desenvolvedor Full Stack** trabalhando 100% remoto.
+
+Venho das **Ciências Biológicas** e estou concluindo **Engenharia de Software**. Do método científico eu trouxe o hábito de investigar o problema antes de escrever código e de comprovar o resultado com testes.
+
+- 🔭 Hoje trabalho em **produção, em dois contratos**: um ERP e um SaaS de BI.
+- 🛡️ Gosto de **arquitetura multi-tenant**, segurança (**RBAC, auditoria, LGPD**) e testes automatizados.
+- 🤖 Uso **IA (Claude Code)** no dia a dia, sempre com revisão de código e testes.
+- 🎯 Busco vagas remotas de **Full Stack, Back-End ou Front-End**.
+
+<br clear="right"/>
+
+### 📈 Em números
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/1.700%2B-commits%20em%20produ%C3%A7%C3%A3o-28910F?style=for-the-badge" />
+<img src="https://img.shields.io/badge/6-clientes%20usando%20o%20ERP-203a43?style=for-the-badge" />
+<img src="https://img.shields.io/badge/89-arquivos%20de%20teste-28910F?style=for-the-badge" />
+<img src="https://img.shields.io/badge/RBAC-4%20n%C3%ADveis%20%2B%20auditoria-203a43?style=for-the-badge" />
+
+</div>
+
+---
+
+## 🚀 O que eu faço
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🧾 ERP para gráficas</h3>
+      <p>Sistema em produção em <b>6 clientes</b>. Atuo nos módulos <b>fiscal (NF-e/NFS-e)</b>, financeiro, compras e arquivos.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white" />
+        <img src="https://img.shields.io/badge/GraphQL-E10098?style=flat-square&logo=graphql&logoColor=white" />
+        <img src="https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white" />
+        <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" />
+        <img src="https://img.shields.io/badge/Redis%2FBull-DC382D?style=flat-square&logo=redis&logoColor=white" />
+        <img src="https://img.shields.io/badge/AWS%20S3-FF9900?style=flat-square&logo=amazons3&logoColor=white" />
+      </p>
+      <sub>Também atualizei serviços de back-end para Node 22/24.</sub>
+    </td>
+    <td width="50%" valign="top">
+      <h3>📊 SaaS multi-tenant de BI</h3>
+      <p>Sou o <b>desenvolvedor principal</b>: dashboards, RBAC em 4 níveis, isolamento por cliente, cache e auditoria.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Next.js%2016-000000?style=flat-square&logo=nextdotjs&logoColor=white" />
+        <img src="https://img.shields.io/badge/React%2019-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
+        <img src="https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white" />
+        <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" />
+        <img src="https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white" />
+      </p>
+      <sub>Na mesma empresa, sou o único dev de um <b>service desk</b> com Node.js/Express, PostgreSQL, 2FA e WhatsApp.</sub>
+    </td>
+  </tr>
+</table>
+
+<div align="center">
+
+[![Ver portfólio](https://img.shields.io/badge/%E2%86%92%20Ver%20meu%20portf%C3%B3lio-28910F?style=for-the-badge)](https://michaelfernandes.vercel.app)
+
+<sub>Os projetos profissionais são privados. Aqui no GitHub ficam os projetos de cursos e os projetos pessoais.</sub>
+
+</div>
+
+---
+
+## 🧭 Como eu trabalho
+
+| 1. Entender | 2. Desenhar | 3. Construir | 4. Comprovar |
+|:---:|:---:|:---:|:---:|
+| Converso com quem usa e mapeio a regra de negócio | Modelo os dados, as permissões e os riscos antes de codar | Código tipado, revisado e com IA como apoio | Testes automatizados, CI/CD e acompanhamento em produção |
+
+---
+
+## 📂 Projetos públicos em destaque
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h4><a href="https://github.com/michaelfernan/TaskManager">✅ TaskManager</a></h4>
+      <sub>Teste técnico full stack: CRUD de tarefas com API REST + GraphQL e Swagger, tudo subindo com um comando no Docker.</sub><br/><br/>
+      <img src="https://img.shields.io/badge/Angular%2017-DD0031?style=flat-square&logo=angular&logoColor=white" />
+      <img src="https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white" />
+      <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" />
+      <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
+    </td>
+    <td width="50%" valign="top">
+      <h4><a href="https://github.com/michaelfernan/Chat-Agent">🤖 Chat Agent</a></h4>
+      <sub>API de chat com agente de IA rodando em LLM local, com ferramenta de cálculo e testes automatizados.</sub><br/><br/>
+      <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" />
+      <img src="https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white" />
+      <img src="https://img.shields.io/badge/Pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white" />
+      <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4><a href="https://github.com/michaelfernan/Trybe-Futebol-Clube">⚽ Futebol Clube</a></h4>
+      <sub>API de times, partidas e classificação, com autenticação, migrations e banco de dados relacional.</sub><br/><br/>
+      <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
+      <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" />
+    </td>
+    <td width="50%" valign="top">
+      <h4><a href="https://github.com/michaelfernan/Trybe-Agrix">🌱 Agrix</a></h4>
+      <sub>API de gestão de fazendas, plantações e fertilizantes, com testes, autenticação e controle de acesso.</sub><br/><br/>
+      <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" />
+      <img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" />
+    </td>
+  </tr>
+</table>
+
+---
+
+## 🛠️ Tecnologias
+
+<div align="center">
+
+<b>Front-End</b><br/>
+<img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,angular,tailwind&perline=6" />
+
+<b>Back-End</b><br/>
+<img src="https://skillicons.dev/icons?i=nodejs,nestjs,express,graphql,py,fastapi,java,spring&perline=8" />
+
+<b>Dados, Infra & Testes</b><br/>
+<img src="https://skillicons.dev/icons?i=postgres,prisma,mongodb,redis,docker,aws,githubactions,vitest,git,linux&perline=10" />
+
+</div>
+
+---
+
+## 📊 Atividade no GitHub
+
+<div align="center">
+
+<img src="https://streak-stats.demolab.com?user=michaelfernan&theme=tokyonight&hide_border=true&ring=28910F&fire=28910F&currStreakLabel=28910F" alt="Sequência de contribuições" />
+
+<img src="./profile-summary-card-output/tokyonight/1-repos-language-distribution.svg" height="170" alt="Linguagens" />
+<img src="./profile-summary-card-output/tokyonight/3-stats.svg" height="170" alt="Estatísticas" />
+
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/michaelfernan/michaelfernan/output/github-contribution-grid-snake-dark.svg" />
+  <img src="https://raw.githubusercontent.com/michaelfernan/michaelfernan/output/github-contribution-grid-snake.svg" alt="Cobrinha de contribuições" />
+</picture>
+
+</div>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:28910F,50:203a43,100:0f2027&height=110&section=footer&animation=twinkling" width="100%" alt="" />
