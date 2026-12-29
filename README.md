@@ -161,7 +161,7 @@ Venho das **Ciências Biológicas** e estou concluindo **Engenharia de Software*
 
 <img src="https://streak-stats.demolab.com?user=michaelfernan&theme=tokyonight&hide_border=true&ring=28910F&fire=28910F&currStreakLabel=28910F" alt="Sequência de contribuições" />
 
-<img src="./profile-summary-card-output/tokyonight/1-repos-language-distribution.svg" height="170" alt="Linguagens" />
+<img src="./profile-summary-card-output/tokyonight/1-repos-per-language.svg" height="170" alt="Linguagens" />
 <img src="./profile-summary-card-output/tokyonight/3-stats.svg" height="170" alt="Estatísticas" />
 
 
